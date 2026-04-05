@@ -1,0 +1,1 @@
+This is a training project I developed as part of the Meta Front-End Developer Professional Certificate. The goal was to build a functional and smooth navigation system for the Little Lemon restaurant website using React Router, ensuring a professional single-page application (SPA) experience."
